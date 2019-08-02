@@ -50,10 +50,6 @@ Therefore this method is used instead of it.
 ## browserSync
 https://laravel-mix.com/docs/4.1/browsersync
 
-Although reloading is necessary to see changes of the SVG file, BrowserSync executes ingection instead of reloading when changing SVG.  
-Options of BrowserSync can not change this behavior.  
-https://github.com/BrowserSync/browser-sync/issues/1287
-
 Following setting must not be set.  
 `${distRelativePath}/** /*`  
 Because injection of changes such as CSS will be not available.  
